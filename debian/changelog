@@ -1,0 +1,5 @@
+python-jsonschema (4.25.1-1) UNRELEASED; urgency=medium
+
+  * Initial Debian packaging of jsonschema 4.25.1.
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Thu, 26 Nov 2026 19:20:00 +0100

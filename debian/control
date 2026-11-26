@@ -1,0 +1,32 @@
+Source: python-jsonschema
+Section: python
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-python,
+ pybuild-plugin-pyproject,
+ python3-all,
+ python3-hatchling,
+ python3-hatch-vcs,
+ python3-hatch-fancy-pypi-readme,
+Standards-Version: 4.7.0
+Homepage: https://python-jsonschema.readthedocs.io/
+Vcs-Git: https://github.com/Vitexus/python-jsonschema.git
+Vcs-Browser: https://github.com/Vitexus/python-jsonschema
+Rules-Requires-Root: no
+
+Package: python3-jsonschema
+Architecture: all
+Depends:
+ ${misc:Depends},
+ ${python3:Depends},
+ python3-attr,
+ python3-jsonschema-specifications,
+ python3-referencing,
+ python3-rpds-py,
+Description: JSON Schema validation for Python
+ jsonschema implements the JSON Schema specification for validating Python
+ objects.
+ .
+ This package provides the Python 3 library and CLI.

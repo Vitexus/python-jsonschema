@@ -1,0 +1,3 @@
+#!/bin/sh
+set -e
+python3 -c "import jsonschema; jsonschema.validate({'x': 1}, {'type': 'object'})"
